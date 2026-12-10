@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bereid een aanvraag voor revisie, levering of een toepassingscheck van je EBS-module voor bij AsTools.">
+  <link rel="canonical" href="https://ebsreman.nl/contact/">
+  <meta name="theme-color" content="#111a17">
+  <title>Contact met AsTools | EBS Reman</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/aanvraag.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhoud">Direct naar de inhoud</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="wordmark" href="/" aria-label="EBS Reman, homepage"><span class="brand-mark" aria-hidden="true">E</span><strong>EBS<span>Reman</span></strong></a>
+      <nav aria-label="Hoofdnavigatie">
+        <a href="/#catalogus">Catalogus</a>
+        <a href="/revisie/">Revisie</a>
+        <a href="/keuzehulp/">Keuzehulp</a>
+        <a href="/veelgestelde-vragen/">Veelgestelde vragen</a>
+        <a href="/contact/" aria-current="page">Contact</a>
+      </nav>
+      <a class="header-shop" href="https://www.astools.nl/">Naar AsTools</a>
+    </div>
+  </header>
+  <main id="inhoud">
+    <header class="subpage-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Broodkruimelpad"><a href="/">Home</a><span aria-current="page">Contact</span></nav>
+        <h1>Contact met AsTools</h1>
+        <p>Stel een vraag over revisie, levering of de toepassing van een EBS-module.</p>
+        <div class="actions">
+          <a class="button" href="#aanvraag">Bereid je aanvraag voor</a>
+          <a class="button outline" href="mailto:info@astools.nl">Mail AsTools</a>
+        </div>
+      </div>
+    </header>
+    <div class="section section-contact">
+    <section class="section wrap request-section" id="aanvraag" aria-labelledby="aanvraagtitel">
+      <div class="request-layout">
+        <div>
+          <h2 id="aanvraagtitel">Bereid je aanvraag voor</h2>
+          <p>Vraag AsTools naar revisie, levering of de juiste toepassing. Vul de modulegegevens in en open daarna een e-mailconcept met jouw aanvraag.</p>
+          <p><a href="/#catalogus">Zoek je onderdeelnummer</a> of kijk op de <a href="https://www.astools.nl/pages/klantenservice">klantenservicepagina van AsTools</a>.</p>
+        </div>
+        <form class="request-form" id="request-form" hidden>
+          <label>Aanvraag voor<select id="intent" name="intent" required><option>Revisie</option><option>Levering</option><option>Toepassing</option></select></label>
+          <div class="request-fields">
+            <label>Voertuigtype<select id="type" name="type" required><option value="">Maak een keuze</option><option>Truck</option><option>Trailer</option><option>Bus</option><option>Anders</option></select></label>
+            <label>Onderdeelnummer<input id="ref" name="ref" required maxlength="80" placeholder="Nummer op het typeplaatje"></label>
+            <label>Merk en model (optioneel)<input id="model" name="model" maxlength="100" placeholder="Bijv. DAF XF"></label>
+            <label>Foutcodes (optioneel)<input id="codes" name="codes" maxlength="150" placeholder="Uit het diagnoserapport"></label>
+          </div>
+          <label><span id="symptoms-label">Omschrijving van de storing</span><textarea id="symptoms" name="symptoms" required maxlength="1200" rows="4" placeholder="Wanneer treedt de storing op?"></textarea></label>
+          <button class="button" type="submit">Maak samenvatting</button>
+          <div id="result" hidden>
+            <label>Samenvatting voor AsTools<textarea id="summary" rows="6" readonly></textarea></label>
+            <div class="request-actions">
+              <a class="button" id="request-email" href="mailto:info@astools.nl">Open e-mail aan AsTools</a>
+              <button class="button secondary" type="button" id="copy">Kopieer tekst</button>
+            </div>
+            <p id="copy-status" role="status"></p>
+          </div>
+        </form>
+        <noscript><p><a href="mailto:info@astools.nl?subject=Revisieaanvraag%20EBS-module">Mail AsTools over revisie</a></p></noscript>
+      </div>
+    </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true">E</span><strong>EBS<span>Reman</span></strong></a><p>Informatie over EBS-modules en revisie, door AsTools.</p></div>
+      <nav aria-label="Service">
+        <a href="/contact/">Contact</a>
+        <a href="/veelgestelde-vragen/">Veelgestelde vragen</a>
+        <a href="https://www.astools.nl/">Webshop AsTools</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
