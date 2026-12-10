@@ -2,6 +2,7 @@ const search = document.querySelector("#modulezoeker");
 const typeFilter = document.querySelector("#modulefilter");
 const count = document.querySelector("#aantal-modules");
 const empty = document.querySelector("#geen-modules");
+const columns = document.querySelector("#catalog-columns");
 const clear = document.querySelector("#wis-filters");
 const storageKey = "ebs-remain-catalogus";
 
@@ -31,6 +32,8 @@ function updateResults() {
 
   count.textContent = visible === 1 ? "1 module gevonden" : `${visible} modules gevonden`;
   empty.hidden = visible !== 0;
+  columns.hidden = visible === 0;
+  clear.hidden = !search.value && !typeFilter.value;
 }
 
 function restoreFilters() {

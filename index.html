@@ -31,9 +31,9 @@
     <section class="hero" aria-labelledby="paginatitel">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Technische catalogus van AsTools</p>
-          <h1 id="paginatitel">EBS-modules<br><em>vinden en reviseren</em></h1>
-          <p class="hero-lead">Zoek op fabrikant- of OE-nummer en vergelijk de werking, specificaties en toepassing van je EBS-module. AsTools helpt je met levering of revisie.</p>
+          <p class="eyebrow">EBS-catalogus van AsTools</p>
+          <h1 id="paginatitel">EBS-modules<br><em>voor truck en trailer</em></h1>
+          <p class="hero-lead">Vind je module op fabrikant- of OE-nummer. Vergelijk de uitvoering en vraag AsTools naar levering, revisie of de juiste toepassing.</p>
           <div class="actions">
             <a class="button primary" href="#catalogus">Zoek een EBS-module</a>
             <a class="button outline-dark" href="#aanvraag">Bereid een aanvraag voor</a>
@@ -48,8 +48,8 @@
     <section class="section catalog-section" id="catalogus" aria-labelledby="catalogustitel">
       <div class="wrap">
         <h2 id="catalogustitel">EBS-catalogus</h2>
-        <p class="section-lead">Vergelijk modules op onderdeelnummer, type en toepassing. Controleer het volledige nummer op het typeplaatje.</p>
-        <div class="catalog-controls" hidden>
+        <p class="section-lead">Neem het volledige nummer op het typeplaatje over, inclusief eventuele letters en voorloopnullen.</p>
+        <div class="catalog-controls" role="search" aria-label="Zoeken in de modulecatalogus" hidden>
           <div class="search-control">
             <label for="modulezoeker">Zoek op onderdeelnummer, merk of voertuig</label>
             <input id="modulezoeker" type="search" placeholder="Bijv. 480 106 605 0, 1867005 of DAF" autocomplete="off">
@@ -64,7 +64,13 @@
             </select>
           </div>
         </div>
-        <p class="result-count" id="aantal-modules" role="status"></p>
+        <div class="catalog-results">
+          <p class="result-count" id="aantal-modules" role="status"></p>
+          <button type="button" class="filter-reset" id="wis-filters" hidden>Wis zoekopdracht en filter</button>
+        </div>
+        <div class="catalog-columns" id="catalog-columns" aria-hidden="true">
+          <span>Onderdeelnummer</span><span>Module</span><span>Type</span>
+        </div>
         <div class="module-list">
           <article class="module" id="wabco-4801066050" data-module="WABCO Gen4 EBS-asmodulator Truck  4801066050 Voor een 24V-EBS-configuratie met een Gen4 1-kanaals asmodulator. WABCO vermeldt DAF OE-nummer 1867005. DAF 1867005 Gen4 · 1 kanaal 24 V 13 bar 185 × 125 × 120 mm" data-references="4801066050||1867005" data-category="asmodulator">
             <a class="module-link" href="/modules/wabco-4801066050/">
@@ -501,10 +507,9 @@
         </div>
         <div class="empty" id="geen-modules" hidden>
           <p>Geen modules gevonden. Probeer een ander onderdeelnummer of pas je filter aan.</p>
-          <button type="button" class="button outline" id="wis-filters">Wis zoekopdracht en filter</button>
         </div>
         <aside class="catalog-help">
-          <div><h3>Staat je module er niet tussen?</h3><p>Geef AsTools het onderdeelnummer en de voertuiggegevens om de mogelijkheden te bespreken.</p></div>
+          <div><h3>Staat je module er niet tussen?</h3><p>Stuur het nummer van je module en de voertuiggegevens. AsTools kan de referentie dan met je vergelijken.</p></div>
           <a class="button outline" href="#aanvraag">Vraag AsTools om advies</a>
         </aside>
       </div>
